@@ -11,6 +11,7 @@ CAPTURE = ROOT.parent / "outputs/season-update-2026-27"
 SEASON = "2026-27"
 SOURCE_NOTES = {"2497248": "InStat source discrepancy: Sydney's player box score totals 93 points, including 18 for Shuyu Yang, while the final score, play-by-play and lineups record 95 (20 for Yang in the event log). Player figures are preserved as published; team results use the verified 95–68 final score."}
 SOURCE_NOTES["2497264"] = "InStat source discrepancy: Sydney’s player box score totals 84 points, including 16 for Lauren Nicholson (2/2 FT), while the final score, periods, play-by-play and lineups record 86. Nicholson has four made free throws and 18 points in the event log. Player figures are preserved as published; team results use the verified 86–69 final score."
+SOURCE_NOTES["2497277"] = "InStat lineup minutes total 39:36 for Bendigo and 39:33 for Tasmania in this 40-minute game. The five-player lineup points and margins reconcile to the final score. Minutes are shown as recorded."
 FIELDS = ["MinutesMIN", "PointsPT", "Field goals madeFG+", "Field goals attemptedFG",
           "Field goals, %FG%", "3-pt field goals made3PT+", "3-pt field goals attempted3PT",
           "3-pt field goals, %3PT%", "Free throws madeFT+", "Free throws attemptedFT",
@@ -81,7 +82,12 @@ def convert(g):
                           possessions=number(row[headers.index("PossessionsPOSS")]), plus_minus=number(row[headers.index("Plus/Minus+/-")]))
             lineup["five_player_lineups"].append(record)
         team_lineups = [r for r in lineup["five_player_lineups"] if r["team"] == g["teams"][i]]
-        assert abs(sum(seconds(r["minutes"]) for r in team_lineups) - duration) <= duration * .01, (g["gameId"], "lineup minutes")
+        lineup_seconds = sum(seconds(r["minutes"]) for r in team_lineups)
+        if g["gameId"] == "2497277":
+            # Both the game view and the InStat lineup export report these totals.
+            assert lineup_seconds == (2376, 2373)[i] or abs(lineup_seconds - duration) <= duration * .01, (g["gameId"], "lineup minutes")
+        else:
+            assert abs(lineup_seconds - duration) <= duration * .01, (g["gameId"], "lineup minutes")
         assert sum(r["points"] for r in team_lineups) == scores[i], (g["gameId"], "lineup points")
         assert sum(r["plus_minus"] for r in team_lineups) == scores[i]-scores[1-i], (g["gameId"], "lineup plus/minus")
     assert len(g["pbp"]) > 100 and all(r[2] for r in g["pbp"][1:]), (g["gameId"], "event labels")

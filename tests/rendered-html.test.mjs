@@ -3,6 +3,17 @@ import test from "node:test";
 import {readFile} from "node:fs/promises";
 
 const currentGames=JSON.parse(await readFile(new URL("../app/season-update.json",import.meta.url),"utf8")).games;
+const boxesForPlayerCounts = JSON.parse(await readFile(new URL("../app/box-scores.json", import.meta.url), "utf8"));
+const {aliases} = JSON.parse(await readFile(new URL("../app/player-profiles.json", import.meta.url), "utf8"));
+const boxPlayers = new Set();
+const boxPlayerSeasons = new Set();
+for (const game of boxesForPlayerCounts.games) {
+  for (const row of game.players) {
+    const player = aliases[row.player] ?? row.player;
+    boxPlayers.add(player);
+    boxPlayerSeasons.add(JSON.stringify([row.season, row.team, player]));
+  }
+}
 
 globalThis.__WNBL_ASSETS={async fetch(request){
   const path=new URL(request.url).pathname.replace(/^\/+/,"")||"analysis-hub.html";
@@ -45,11 +56,11 @@ test("keeps decision tools as dedicated pages",async()=>{
 test("provides a standalone, searchable player statistics page",async()=>{
   const{status,body}=await fetchPage("player-statistics.html");assert.equal(status,200);
   for(const text of ["Player statistics","Box stats","Advanced","Player name","Total points created","Creation dependency"])assert.ok(body.includes(text),text);
-  const data=jsonScript(body,"player-table-data");assert.equal(data.players.length,876);assert.equal(data.seasons.length,8);assert.ok(Object.keys(data.slugs).length>=360);
+  const data=jsonScript(body,"player-table-data");assert.equal(data.players.length,boxPlayerSeasons.size);assert.equal(data.seasons.length,8);assert.ok(Object.keys(data.slugs).length>=360);
 });
 
 test("creates all player profiles and supplies integrated creation data",async()=>{
-  const profiles=JSON.parse(await readFile(new URL("../app/player-profiles.json",import.meta.url),"utf8"));assert.equal(profiles.profiles.length,394);
+  const profiles=JSON.parse(await readFile(new URL("../app/player-profiles.json",import.meta.url),"utf8"));assert.equal(profiles.profiles.length,boxPlayers.size);
   for(const slug of ["abbey-ellis","miela-sowah","courtney-woods","alexandra-fowler"]){const{status,body}=await fetchPage(`player-${slug}.html`);assert.equal(status,200);const data=jsonScript(body,"profile-data");assert.equal(data.profiles[0].slug,slug);assert.ok(data.analysis);assert.ok(Array.isArray(data.analysis.creation));assert.ok(Array.isArray(data.analysis.connections));assert.ok(Array.isArray(data.analysis.development));assert.ok(body.includes("profile-analysis" )||body.includes("site-shell.js"));}
   const shell=(await fetchPage("site-shell.js")).body;for(const text of ["Creation and connections","Total points created","Creator–scorer connections","Season-to-season role change"])assert.ok(shell.includes(text),text);
 });
@@ -78,7 +89,7 @@ test("retains complete team, league and box-score pages",async()=>{
 
 test("retains the validated eight-season analysis datasets",async()=>{
   const d=JSON.parse(await readFile(new URL("../app/data.json",import.meta.url),"utf8")),deep=JSON.parse(await readFile(new URL("../app/deep-dives.json",import.meta.url),"utf8"));
-  assert.deepEqual(d.meta.seasons,["2019-20","2020","2021-22","2022-23","2023-24","2024-25","2025-26","2026-27"]);assert.equal(d.meta.games,591+currentGames);assert.equal(d.meta.possessions,111772.8);assert.equal(d.meta.possession_definition,"Possessions used for PPP calculations");assert.equal(d.players.length,876);assert.equal(d.teams.length,65);
+  assert.deepEqual(d.meta.seasons,["2019-20","2020","2021-22","2022-23","2023-24","2024-25","2025-26","2026-27"]);assert.equal(d.meta.games,591+currentGames);assert.equal(d.meta.possessions,Number(d.teams.reduce((sum, team) => sum + team.possessions, 0).toFixed(1)));assert.equal(d.meta.possession_definition,"Possessions used for PPP calculations");assert.equal(d.players.length,boxPlayerSeasons.size);assert.equal(d.teams.length,65);
   assert.equal(deep.dependence.length,65);assert.equal(deep.runs.length,65);assert.equal(deep.sustainability.length,65);assert.equal(deep.continuity.filter(r=>r.season!=="2026-27").length,48);assert.equal(deep.continuity_bins.length,3);assert.equal(deep.continuity_sensitivity.length,3);assert.equal(deep.identity_audit.length,7);assert.ok(deep.connections.length>4000);assert.ok(deep.creation_dependency.length>800);assert.ok(deep.score_pressure.length>300);assert.ok(deep.quarter_profiles.length>200);assert.ok(deep.development.length>250);
 });
 
@@ -198,7 +209,7 @@ test("shows all six same-game on-off measures and preserves lineup coverage",asy
 
 test("calculates and displays traditional and WNBL-adjusted Win Shares",async()=>{
   const winShares=JSON.parse(await readFile(new URL("../app/win-shares.json",import.meta.url),"utf8"));
-  assert.equal(winShares.meta.player_seasons,876);assert.equal(winShares.meta.team_seasons,65);assert.equal(winShares.records.length,876);
+  assert.equal(winShares.meta.player_seasons,boxPlayerSeasons.size);assert.equal(winShares.meta.team_seasons,65);assert.equal(winShares.records.length,boxPlayerSeasons.size);
   for(const row of winShares.records){for(const key of ["offensive_win_shares","defensive_win_shares","win_shares","win_shares_per_40","adjusted_win_shares","adjusted_win_shares_per_40"])assert.ok(Number.isFinite(row[key]),`${row.player}: ${key}`);assert.ok(Math.abs(row.win_shares-row.offensive_win_shares-row.defensive_win_shares)<1e-9,row.player)}
   assert.ok(winShares.reconciliation.every(row=>Math.abs(row.adjusted_player_win_shares-row.player_win_shares)<1e-9));
   const profiles=JSON.parse(await readFile(new URL("../app/player-profiles.json",import.meta.url),"utf8")),alicia=profiles.profiles.find(p=>p.name==="Alicia Froling").season_stats.find(r=>r.season==="2025-26"&&r.team==="Townsville");

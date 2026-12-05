@@ -805,6 +805,30 @@ season,game_id,team_id,team,kills,had_kill,won
 2026-27,2497274,team_4582b92893,University of Canberra Capitals,6,True,False
 2026-27,2497275,team_f8bd570511,Bendigo Spirit,5,True,False
 2026-27,2497275,team_626dba9359,Townsville Fire,7,True,True
+2026-27,2497276,team_e49084a18e,Perth Lynx,6,True,True
+2026-27,2497276,team_4582b92893,University of Canberra Capitals,4,True,False
+2026-27,2497277,team_ac2feea530,Tasmania Jewels,6,True,False
+2026-27,2497277,team_f8bd570511,Bendigo Spirit,8,True,True
+2026-27,2497278,team_c51f6c2fb8,Geelong Venom,8,True,True
+2026-27,2497278,team_4582b92893,University of Canberra Capitals,8,True,False
+2026-27,2497279,team_d331fde894,Sydney Flames,4,True,False
+2026-27,2497279,team_626dba9359,Townsville Fire,6,True,True
+2026-27,2497280,team_454fef3ef9,Adelaide Lightning,3,True,False
+2026-27,2497280,team_e49084a18e,Perth Lynx,5,True,True
+2026-27,2497281,team_9428352aca,Southside Melbourne Flyers,5,True,False
+2026-27,2497281,team_f8bd570511,Bendigo Spirit,9,True,True
+2026-27,2497282,team_4582b92893,University of Canberra Capitals,5,True,False
+2026-27,2497282,team_ac2feea530,Tasmania Jewels,5,True,True
+2026-27,2497283,team_c51f6c2fb8,Geelong Venom,5,True,False
+2026-27,2497283,team_626dba9359,Townsville Fire,7,True,True
+2026-27,2497284,team_9428352aca,Southside Melbourne Flyers,6,True,False
+2026-27,2497284,team_454fef3ef9,Adelaide Lightning,4,True,True
+2026-27,2497285,team_f8bd570511,Bendigo Spirit,10,True,True
+2026-27,2497285,team_4582b92893,University of Canberra Capitals,1,True,False
+2026-27,2497286,team_d331fde894,Sydney Flames,7,True,True
+2026-27,2497286,team_e49084a18e,Perth Lynx,4,True,False
+2026-27,2497287,team_454fef3ef9,Adelaide Lightning,4,True,False
+2026-27,2497287,team_626dba9359,Townsville Fire,7,True,True
 2019-20,328617,team_4582b92893,University of Canberra Capitals,7,True,True
 2019-20,328617,team_c51f6c2fb8,Geelong Venom,6,True,False
 2019-20,328618,team_9428352aca,Southside Melbourne Flyers,8,True,True

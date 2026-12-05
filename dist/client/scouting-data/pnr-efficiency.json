@@ -910,6 +910,7 @@
       }
     }
   },
+  "69ea4daa-7351-11f1-9b4d-5f73359fa50c": null,
   "69eb20e4-7351-11f1-b7fa-e3861d03ba50": {
     "GEE": {
       "Over": {
@@ -961,6 +962,124 @@
       }
     }
   },
+  "69ec20ba-7351-11f1-a1ca-6b900aeef199": null,
+  "69eca873-7351-11f1-8f26-7d0f66589dc6": {
+    "PER": {
+      "Multiple coverages": {
+        "points": 4,
+        "possessions": 3,
+        "turnovers": 0
+      },
+      "Over": {
+        "points": 20,
+        "possessions": 10,
+        "turnovers": 0
+      },
+      "Switch": {
+        "points": 5,
+        "possessions": 5,
+        "turnovers": 1
+      },
+      "Under": {
+        "points": 8,
+        "possessions": 5,
+        "turnovers": 0
+      },
+      "Untagged": {
+        "points": 0,
+        "possessions": 6,
+        "turnovers": 6
+      }
+    },
+    "UCC": {
+      "Hedge": {
+        "points": 0,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Multiple coverages": {
+        "points": 3,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Over": {
+        "points": 9,
+        "possessions": 7,
+        "turnovers": 0
+      },
+      "Switch": {
+        "points": 8,
+        "possessions": 6,
+        "turnovers": 0
+      },
+      "Under": {
+        "points": 4,
+        "possessions": 2,
+        "turnovers": 0
+      }
+    }
+  },
+  "69ee13b7-7351-11f1-b2c4-b5d70af55abd": null,
+  "69ee16a4-7351-11f1-bc62-2b9564a39a43": null,
+  "69ee36b5-7351-11f1-816d-2d08c8a91f99": null,
+  "69ee61da-7351-11f1-aed5-af6d2ee2976c": {
+    "GEE": {
+      "Over": {
+        "points": 0,
+        "possessions": 4,
+        "turnovers": 0
+      },
+      "Switch": {
+        "points": 2,
+        "possessions": 2,
+        "turnovers": 0
+      },
+      "Under": {
+        "points": 5,
+        "possessions": 5,
+        "turnovers": 0
+      },
+      "Untagged": {
+        "points": 0,
+        "possessions": 4,
+        "turnovers": 4
+      }
+    },
+    "UCC": {
+      "Hedge": {
+        "points": 2,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Multiple coverages": {
+        "points": 1,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Over": {
+        "points": 6,
+        "possessions": 7,
+        "turnovers": 0
+      },
+      "Switch": {
+        "points": 3,
+        "possessions": 4,
+        "turnovers": 2
+      },
+      "Under": {
+        "points": 3,
+        "possessions": 2,
+        "turnovers": 0
+      },
+      "Untagged": {
+        "points": 0,
+        "possessions": 2,
+        "turnovers": 2
+      }
+    }
+  },
+  "69eeda9f-7351-11f1-bda0-8f803db43451": null,
+  "69f073b3-7351-11f1-ad4d-d176fdac4a1f": null,
   "69f4e88e-7351-11f1-943d-edfe2fdc2e03": null,
   "69f4f853-7351-11f1-949c-bbe6f2ed7c06": {
     "SMF": {
@@ -1023,6 +1142,108 @@
       }
     }
   },
+  "69f6a692-7351-11f1-ac10-e93d858dba63": {
+    "GEE": {
+      "Over": {
+        "points": 9,
+        "possessions": 10,
+        "turnovers": 0
+      },
+      "Switch": {
+        "points": 9,
+        "possessions": 6,
+        "turnovers": 0
+      },
+      "Under": {
+        "points": 2,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Untagged": {
+        "points": 0,
+        "possessions": 2,
+        "turnovers": 2
+      }
+    },
+    "TSV": {
+      "Double (trap)": {
+        "points": 0,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Hedge": {
+        "points": 4,
+        "possessions": 2,
+        "turnovers": 0
+      },
+      "Over": {
+        "points": 4,
+        "possessions": 4,
+        "turnovers": 1
+      },
+      "Switch": {
+        "points": 10,
+        "possessions": 7,
+        "turnovers": 0
+      },
+      "Under": {
+        "points": 8,
+        "possessions": 3,
+        "turnovers": 0
+      },
+      "Untagged": {
+        "points": 0,
+        "possessions": 4,
+        "turnovers": 4
+      }
+    }
+  },
+  "69f7952f-7351-11f1-bb8f-53a2ccab0b2a": {
+    "ADL": {
+      "Over": {
+        "points": 2,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Switch": {
+        "points": 2,
+        "possessions": 3,
+        "turnovers": 0
+      },
+      "Untagged": {
+        "points": 0,
+        "possessions": 4,
+        "turnovers": 4
+      }
+    },
+    "SMF": {
+      "Double (trap)": {
+        "points": 3,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Over": {
+        "points": 7,
+        "possessions": 3,
+        "turnovers": 0
+      },
+      "Switch": {
+        "points": 6,
+        "possessions": 3,
+        "turnovers": 0
+      },
+      "Under": {
+        "points": 0,
+        "possessions": 1,
+        "turnovers": 0
+      },
+      "Untagged": {
+        "points": 0,
+        "possessions": 1,
+        "turnovers": 1
+      }
+    }
+  },
   "6a023032-7351-11f1-8a16-579d3219466f": null,
   "6a0349e0-7351-11f1-b3a4-11a5cc8928e3": null,
   "6a0448e8-7351-11f1-affa-2583932f6c8e": {
@@ -1080,5 +1301,6 @@
         "turnovers": 1
       }
     }
-  }
+  },
+  "6a16a6d4-7351-11f1-9bfd-db501b5fe18f": null
 }
