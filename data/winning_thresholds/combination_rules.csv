@@ -19,6 +19,6 @@ three_attempted,3PA,at_least,28,turnovers,Turnovers,at_most,10,42,0.642857142857
 fga_plus_fta_margin,FGA + FTA differential,at_least,10,possessions,Possessions,at_least,95,48,0.8125,39,0.6410256410256411,0.484178631846895,0.772581153035089
 three_attempted,3PA,at_least,28,turnover_rate,Turnover rate,at_most,0.12,46,0.6521739130434783,64,0.625,0.5025015331382642,0.7333419611189468
 steals,Steals,at_least,12,live_ball_turnovers_forced,Live-ball turnovers forced,at_least,12,65,0.7692307692307693,75,0.6133333333333333,0.5001726873212743,0.7154495222736602
-fga_plus_fta,FGA + FTA,at_least,95,possessions,Possessions,at_least,95,48,0.6875,59,0.559322033898305,0.4328913027042265,0.6784998776603726
+fga_plus_fta,FGA + FTA,at_least,95,possessions,Possessions,at_least,95,48,0.6875,60,0.5666666666666667,0.44103214654694856,0.6842779960559936
 three_attempted,3PA,at_least,28,possessions,Possessions,at_least,95,43,0.5581395348837209,61,0.5081967213114754,0.386024064532302,0.6293981335627482
 possessions,Possessions,at_least,95,defensive_rebound_pct,Defensive rebound %,at_least,0.8,41,0.8048780487804879,29,0.41379310344827586,0.2551293527964552,0.5926247152148476

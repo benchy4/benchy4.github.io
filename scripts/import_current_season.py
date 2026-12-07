@@ -12,6 +12,8 @@ SEASON = "2026-27"
 SOURCE_NOTES = {"2497248": "InStat source discrepancy: Sydney's player box score totals 93 points, including 18 for Shuyu Yang, while the final score, play-by-play and lineups record 95 (20 for Yang in the event log). Player figures are preserved as published; team results use the verified 95–68 final score."}
 SOURCE_NOTES["2497264"] = "InStat source discrepancy: Sydney’s player box score totals 84 points, including 16 for Lauren Nicholson (2/2 FT), while the final score, periods, play-by-play and lineups record 86. Nicholson has four made free throws and 18 points in the event log. Player figures are preserved as published; team results use the verified 86–69 final score."
 SOURCE_NOTES["2497277"] = "InStat lineup minutes total 39:36 for Bendigo and 39:33 for Tasmania in this 40-minute game. The five-player lineup points and margins reconcile to the final score. Minutes are shown as recorded."
+SOURCE_NOTES['2497288'] = 'InStat lists 66 field-goal attempts for Southside and 25 and 27 three-point attempts for Southside and Canberra respectively. The official box lists 68, 26 and 28. Box-score stats preserve InStat; the official shot chart excludes an extra Q3 6:01 tip-in marker recorded alongside a shooting foul.'
+SOURCE_NOTES['2497289'] = 'The official shot chart excludes an anonymous Q1 5:26 three-point marker superseded by a free-throw sequence. After removing it, both teams’ plotted attempts and makes reconcile to the official box.'
 FIELDS = ["MinutesMIN", "PointsPT", "Field goals madeFG+", "Field goals attemptedFG",
           "Field goals, %FG%", "3-pt field goals made3PT+", "3-pt field goals attempted3PT",
           "3-pt field goals, %3PT%", "Free throws madeFT+", "Free throws attemptedFT",

@@ -1,9 +1,9 @@
 {
   "season": "2026-27",
-  "as_of": "2026-12-05",
-  "updated_at": "2026-12-05T21:59:34.542091+00:00",
+  "as_of": "2026-12-06",
+  "updated_at": "2026-12-07T22:58:26.965184+00:00",
   "complete": false,
-  "games": 44,
+  "games": 46,
   "clubs": 9,
   "game_ids": [
     "2497244",
@@ -49,20 +49,24 @@
     "2497284",
     "2497285",
     "2497286",
-    "2497287"
+    "2497287",
+    "2497288",
+    "2497289"
   ],
   "instat_source": "https://app.hudl.com/instat/basketball/tournaments/409",
   "result_verification_source": "https://schedule.wnbl.com.au/api/calendar/schedule?league=wnbl&limit=200&offset=0&year=2026",
   "checks": {
-    "official_schedule_matches": 44,
-    "player_plus_minus_matches": 44,
-    "lineup_score_and_margin_matches": 44,
+    "official_schedule_matches": 46,
+    "player_plus_minus_matches": 46,
+    "lineup_score_and_margin_matches": 46,
     "automated_tests_passed": 51
   },
   "source_notes": {
     "2497248": "InStat source discrepancy: Sydney's player box score totals 93 points, including 18 for Shuyu Yang, while the final score, play-by-play and lineups record 95 (20 for Yang in the event log). Player figures are preserved as published; team results use the verified 95–68 final score.",
     "2497264": "InStat source discrepancy: Sydney’s player box score totals 84 points, including 16 for Lauren Nicholson (2/2 FT), while the final score, periods, play-by-play and lineups record 86. Nicholson has four made free throws and 18 points in the event log. Player figures are preserved as published; team results use the verified 86–69 final score.",
-    "2497277": "InStat lineup minutes total 39:36 for Bendigo and 39:33 for Tasmania in this 40-minute game. The five-player lineup points and margins reconcile to the final score. Minutes are shown as recorded."
+    "2497277": "InStat lineup minutes total 39:36 for Bendigo and 39:33 for Tasmania in this 40-minute game. The five-player lineup points and margins reconcile to the final score. Minutes are shown as recorded.",
+    "2497288": "InStat lists 66 field-goal attempts for Southside and 25 and 27 three-point attempts for Southside and Canberra respectively. The official box lists 68, 26 and 28. Box-score stats preserve InStat; the official shot chart excludes an extra Q3 6:01 tip-in marker recorded alongside a shooting foul.",
+    "2497289": "The official shot chart excludes an anonymous Q1 5:26 three-point marker superseded by a free-throw sequence. After removing it, both teams’ plotted attempts and makes reconcile to the official box."
   },
   "historical_gaps": [
     "236477",
