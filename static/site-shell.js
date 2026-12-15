@@ -2,6 +2,7 @@
 const navGroups=[
   ["Explore",[["Deep Dives","analysis-hub.html"],["League","league-statistics.html"],["Teams","team-statistics.html"],["Players","player-statistics.html"],["Compare","compare.html"],["Box scores","box-score-finder.html"]]],
   ["Deep Dives",[
+    ["Fire coaching report","fire-coaching-report.html","Scouting"],
     ["Shot maps","scouting.html?view=shots","Scouting"],["Pick-and-roll coverage","scouting.html?view=coverage","Scouting"],["Player on/off","scouting.html?view=impact","Scouting"],
     ["Assist chemistry","assist-chemistry.html","Creation & personnel"],["Scoring distribution","scoring-distribution.html","Creation & personnel"],["Player dependency","player-dependency.html","Creation & personnel"],["Roster continuity","roster-continuity.html","Creation & personnel"],["Rotation compression","rotation-compression.html","Creation & personnel"],["Performance change","player-development.html","Creation & personnel"],
     ["Scoring runs","scoring-runs.html","Game patterns & outcomes"],["Margin Impact","game-state-performance.html","Game patterns & outcomes"],["Result Variance","performance-variance.html","Game patterns & outcomes"],["Win thresholds","win-thresholds.html","Game patterns & outcomes"],
