@@ -14,6 +14,11 @@ SOURCE_NOTES["2497264"] = "InStat source discrepancy: Sydney’s player box scor
 SOURCE_NOTES["2497277"] = "InStat lineup minutes total 39:36 for Bendigo and 39:33 for Tasmania in this 40-minute game. The five-player lineup points and margins reconcile to the final score. Minutes are shown as recorded."
 SOURCE_NOTES['2497288'] = 'InStat lists 66 field-goal attempts for Southside and 25 and 27 three-point attempts for Southside and Canberra respectively. The official box lists 68, 26 and 28. Box-score stats preserve InStat; the official shot chart excludes an extra Q3 6:01 tip-in marker recorded alongside a shooting foul.'
 SOURCE_NOTES['2497289'] = 'The official shot chart excludes an anonymous Q1 5:26 three-point marker superseded by a free-throw sequence. After removing it, both teams’ plotted attempts and makes reconcile to the official box.'
+SOURCE_NOTES['2497285'] = 'The refreshed WNBL shot feed reconciles to the latest official box, including 66 Bendigo field-goal attempts. InStat player box values are preserved.'
+SOURCE_NOTES['2497290'] = 'The WNBL acknowledged an extra point but retained the official 96–82 final. Official chart attempts are 70 (Bendigo) and 78 (Perth); InStat player totals are 68 and 77. Each view retains its source.'
+SOURCE_NOTES['2497291'] = 'WNBL lists 68 Canberra field-goal attempts; InStat player totals list 69. The shot chart uses the WNBL feed.'
+SOURCE_NOTES['2497292'] = 'The refreshed official WNBL chart excludes the superseded Q3 3:39 scoring marker and reconciles with the official box. Townsville attempts: 68 field goals and 29 threes in the WNBL chart; 67 and 28 in InStat player totals.'
+SOURCE_NOTES['2497294'] = 'Overtime is included. WNBL chart attempts: Sydney 75 and Townsville 83. InStat player totals list 76 and 82 respectively; box and chart retain their respective sources.'
 FIELDS = ["MinutesMIN", "PointsPT", "Field goals madeFG+", "Field goals attemptedFG",
           "Field goals, %FG%", "3-pt field goals made3PT+", "3-pt field goals attempted3PT",
           "3-pt field goals, %3PT%", "Free throws madeFT+", "Free throws attemptedFT",

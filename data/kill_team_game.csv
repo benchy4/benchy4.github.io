@@ -833,6 +833,20 @@ season,game_id,team_id,team,kills,had_kill,won
 2026-27,2497288,team_4582b92893,University of Canberra Capitals,3,True,False
 2026-27,2497289,team_c51f6c2fb8,Geelong Venom,7,True,True
 2026-27,2497289,team_ac2feea530,Tasmania Jewels,5,True,False
+2026-27,2497290,team_e49084a18e,Perth Lynx,3,True,False
+2026-27,2497290,team_f8bd570511,Bendigo Spirit,6,True,True
+2026-27,2497291,team_454fef3ef9,Adelaide Lightning,7,True,False
+2026-27,2497291,team_4582b92893,University of Canberra Capitals,7,True,True
+2026-27,2497292,team_9428352aca,Southside Melbourne Flyers,3,True,False
+2026-27,2497292,team_626dba9359,Townsville Fire,9,True,True
+2026-27,2497293,team_f8bd570511,Bendigo Spirit,5,True,True
+2026-27,2497293,team_c51f6c2fb8,Geelong Venom,6,True,False
+2026-27,2497294,team_d331fde894,Sydney Flames,4,True,False
+2026-27,2497294,team_626dba9359,Townsville Fire,11,True,True
+2026-27,2497295,team_e49084a18e,Perth Lynx,8,True,False
+2026-27,2497295,team_ac2feea530,Tasmania Jewels,8,True,True
+2026-27,2497296,team_d331fde894,Sydney Flames,8,True,True
+2026-27,2497296,team_4582b92893,University of Canberra Capitals,5,True,False
 2019-20,328617,team_4582b92893,University of Canberra Capitals,7,True,True
 2019-20,328617,team_c51f6c2fb8,Geelong Venom,6,True,False
 2019-20,328618,team_9428352aca,Southside Melbourne Flyers,8,True,True
